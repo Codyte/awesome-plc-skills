@@ -1,0 +1,23 @@
+name: Lint README
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  markdown-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required sections and links format
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          text = pathlib.Path("README.md").read_text(encoding="utf-8")
+          for heading in ("## Contents", "## Siemens TIA Portal", "## Disclosure"):
+              assert heading in text, f"Missing heading: {heading}"
+          bad = re.findall(r"\[[^\]]+\]\(\s*\)", text)
+          assert not bad, f"Empty markdown links: {bad}"
+          print("README structure OK")
+          PY
