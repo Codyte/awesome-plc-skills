@@ -57,6 +57,7 @@ Designed for engineers using coding agents (**Claude Code, Codex, Cursor, Windsu
 - [tiacommander-mcp](https://github.com/a4webdev/tiacommander-mcp) *(Source-available)* — Connects MCP-capable assistants to TIA Portal Openness.
 - [tia-copilot-genai-bridge](https://github.com/feelautom/tia-copilot-genai-bridge) *(Open source, MIT)* — Bridges generative AI to TIA Portal for SCL generation and project-structure inspection.
 - [Smart200-MicroWIN-MCP](https://github.com/bulaofen0036-coder/Smart200-MicroWIN-MCP) *(Source-available)* — MCP engine for Siemens S7-200 SMART / STEP 7-MicroWIN projects.
+- [TiaMcpXE](https://github.com/DataLogXE/TiaMcpXE) *(Open source, MPL-2.0)* — MCP server for TIA Portal V19–V21 (Openness), PLCSIM and S7 CPUs; reads project files and STEP 7 V5 projects without TIA Portal. Runs locally on Windows; online access only to PLC addresses released by the user, read and write separately.
 
 ## CODESYS & Multi-OEM IEC 61131-3
 
