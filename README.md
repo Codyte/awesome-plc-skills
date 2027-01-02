@@ -63,6 +63,7 @@ Designed for engineers using coding agents (**Claude Code, Codex, Cursor, Windsu
 - [Codesys-CLI](https://github.com/Codyte/Codesys-CLI) *(Commercial, 14-day trial, on-prem)* — Deterministic CLI & agent skill for CODESYS V3.5 and multi-OEM IDEs (Altus MasterTool, Schneider Machine Expert, WAGO, WEG, ABB, Eaton, Festo, Turck, Lenze, Bosch Rexroth): 53 JSON verbs across Ring 0 offline PLCopen XML/ST analysis, Ring 1 headless IDE scripting, and Ring 2 SoftPLC/OPC UA simulation. Dry-run by default. ([AGENTS.md](https://github.com/Codyte/Codesys-CLI/blob/main/docs/AGENTS.md) · [VERBS.md](https://github.com/Codyte/Codesys-CLI/blob/main/docs/VERBS.md))
 - [codesys-mcp-toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit) *(Open source, MIT)* — MCP server toolkit for automating CODESYS projects from AI coding agents.
 - [Codesys-MCP](https://github.com/luke-harriman/Codesys-MCP) *(Open source, MIT)* — Exposes CODESYS V3.5 scripting API tools over MCP with ready-to-use `.mcp.json` configuration.
+- [mcptoolkit-for-codesys](https://github.com/zbest1000/mcptoolkit-for-codesys) *(Open source, MIT)* — MCP server for CODESYS V3.5: ST, ladder, FBD and SFC, builds and simulation tests. Runs locally on Windows. Real controllers are off by default.
 
 ## Rockwell Automation / Studio 5000
 
